@@ -8,7 +8,7 @@
 
 package org.extensiblecatalog.ncip.v2.common;
 
-import org.apache.commons.lang.builder.ReflectionToStringBuilder;
+import org.apache.commons.lang3.builder.ReflectionToStringBuilder;
 import org.apache.log4j.Logger;
 import org.extensiblecatalog.ncip.v2.service.ApplicationProfileType;
 

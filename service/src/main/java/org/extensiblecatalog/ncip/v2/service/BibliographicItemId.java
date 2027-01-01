@@ -8,7 +8,7 @@
 
 package org.extensiblecatalog.ncip.v2.service;
 
-import org.apache.commons.lang.builder.ReflectionToStringBuilder;
+import org.apache.commons.lang3.builder.ReflectionToStringBuilder;
 
 /**
  * A bibliographic item idenifier. Examples are an ISBN, Government Document number, Legal Deposit Number, etc.
