@@ -10,7 +10,7 @@ package org.extensiblecatalog.ncip.v2.service;
 
 import java.math.BigDecimal;
 
-import org.apache.commons.lang.builder.ReflectionToStringBuilder;
+import org.apache.commons.lang3.builder.ReflectionToStringBuilder;
 
 /**
  * Description of a specific physical or electronic Item belonging to an Agency's collection(s).

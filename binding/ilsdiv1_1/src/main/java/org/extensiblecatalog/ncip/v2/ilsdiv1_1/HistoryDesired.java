@@ -8,7 +8,7 @@
 
 package org.extensiblecatalog.ncip.v2.ilsdiv1_1;
 
-import org.apache.commons.lang.builder.ReflectionToStringBuilder;
+import org.apache.commons.lang3.builder.ReflectionToStringBuilder;
 
 import java.math.BigDecimal;
 

@@ -8,8 +8,8 @@
 
 package org.extensiblecatalog.ncip.v2.ilsdiv1_1;
 
-import org.apache.commons.lang.ArrayUtils;
-import org.apache.commons.lang.builder.ReflectionToStringBuilder;
+import org.apache.commons.lang3.ArrayUtils;
+import org.apache.commons.lang3.builder.ReflectionToStringBuilder;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;
